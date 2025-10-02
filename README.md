@@ -2,6 +2,9 @@
 
 A comprehensive options trading simulator that calculates profit/loss scenarios and visualizes payoff curves for various options strategies. Built with Next.js, TypeScript, Chart.js, and enhanced with AI-powered strategy explanations.
 
+https://github.com/user-attachments/assets/50dba148-9129-4174-8382-cd5619c60d1c
+
+
 ## Features
 
 ### Core Functionality
